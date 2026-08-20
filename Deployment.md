@@ -281,7 +281,7 @@ re-deploying a known-good image tag:
 
 ## Operational references
 
-- [docs/operators/voipms-provisioning-runbook.md](https://github.com/whereiskurt/klanker-voice/blob/main/docs/operators/voipms-provisioning-runbook.md) —
+- [docs/operators/voipms-provisioning-runbook.md](VoIPms-Provisioning) —
   step-by-step recipe for provisioning a VoIP.ms subaccount and DID for the telephony edge.
 - [docs/operators/phase12-seed-data.md](https://github.com/whereiskurt/klanker-voice/blob/main/docs/operators/phase12-seed-data.md) — operator-only seed
   data and parameters (e.g. the `/kmv/operators/*` SSM prefix, which no service task role is ever
